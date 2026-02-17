@@ -1,0 +1,5 @@
+Flask>=2.0
+openai
+numpy
+scikit-learn
+joblib
